@@ -12,12 +12,14 @@ Desarrollador Android con unos 5 años de experiencia, desde Málaga. Kotlin, Je
 |---|---|---|
 | **Signo** | Carta astral y compatibilidad | [Google Play](https://play.google.com/store/apps/details?id=com.danielrp.signo) · [web](https://danrodguez.github.io/signo/) |
 | **Cumple** | Cumpleaños e ideas de regalo | [web](https://danrodguez.github.io/cumple/) · pronto en Google Play |
-| **Turnos** | Calendario de turnos rotativos, horas y sueldo del mes | en camino |
-| **Caduca** | Caducidades, garantías y suscripciones | en camino |
-| **Mascotas** | Vacunas, cuidados y peso de tus mascotas | en camino |
-| **Inventario** | Dónde está cada cosa de casa, préstamos y garantías | en camino |
+| **Turnos** | Calendario de turnos rotativos, horas y sueldo del mes | [web](https://danrodguez.github.io/turnos/) · pronto en Google Play |
+| **Caduca** | Caducidades, garantías y suscripciones | [web](https://danrodguez.github.io/caduca/) · pronto en Google Play |
+| **Mascotas** | Vacunas, cuidados y peso de tus mascotas | [web](https://danrodguez.github.io/mascotas/) · pronto en Google Play |
+| **Inventario** | Dónde está cada cosa de casa, préstamos y garantías | [web](https://danrodguez.github.io/inventario/) · pronto en Google Play |
 
 Todas con Kotlin Multiplatform y Compose Multiplatform, 9 idiomas, modo oscuro y accesibilidad (letra grande, tablet).
+
+Todas las apps en [danrodguez.github.io](https://danrodguez.github.io).
 
 #### 🗂️ Proyectos anteriores
 - [Desaparecidos](https://github.com/danrodguez/Desaparecidos): búsqueda de personas y animales desaparecidos con Google Maps.
