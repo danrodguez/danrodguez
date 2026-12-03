@@ -8,6 +8,8 @@ Desarrollador Android con unos 5 años de experiencia, desde Málaga. Kotlin, Je
 
 #### 📱 Mis apps
 
+![Signo, Cumple, Turnos, Caduca, Mascotas e Inventario](apps.png)
+
 | App | Qué hace | Dónde |
 |---|---|---|
 | **Signo** | Carta astral y compatibilidad | [Google Play](https://play.google.com/store/apps/details?id=com.danielrp.signo) · [web](https://danrodguez.github.io/signo/) |
@@ -24,5 +26,3 @@ Todas las apps en [danrodguez.github.io](https://danrodguez.github.io).
 #### 🗂️ Proyectos anteriores
 - [Desaparecidos](https://github.com/danrodguez/Desaparecidos): búsqueda de personas y animales desaparecidos con Google Maps.
 - [TemporizadorWifi](https://github.com/danrodguez/TemporizadorWifi): acceso temporal a una wifi con usuarios en base de datos.
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=danrodguez)
